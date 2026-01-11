@@ -3,10 +3,10 @@ import { CheckCircle2 } from "lucide-react";
 
 export function About() {
   const highlights = [
-    "5+ Years of Full Stack Development",
-    "Expert in React, Node.js, and TypeScript",
-    "Focused on Performance & Accessibility",
-    "Strong UI/UX Design Sensibility"
+    "Aspiring Java Backend Developer",
+    "Proficient in Spring Boot & REST APIs",
+    "Strong Foundation in Data Structures",
+    "Committed to Clean & Scalable Code"
   ];
 
   return (
@@ -36,12 +36,12 @@ export function About() {
             About <span className="text-primary">Me</span>
           </h2>
           <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-            I am a dedicated software engineer with a passion for creating digital solutions that make a difference. 
-            With a background in both design and engineering, I bridge the gap between aesthetics and functionality.
+            I am a passionate software engineer focused on building robust backend systems. 
+            As a fresh graduate, I bring a strong foundation in computer science and a deep interest in Java-based technologies.
           </p>
           <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
-            When I'm not coding, you can find me exploring new technologies, contributing to open-source projects, 
-            or hiking in the great outdoors. I believe in continuous learning and pushing the boundaries of what's possible on the web.
+            I am eager to apply my technical skills to real-world projects and grow within a professional development team. 
+            I believe in writing clean, maintainable code and am always looking to learn and implement industry best practices.
           </p>
 
           <div className="grid sm:grid-cols-2 gap-4">
