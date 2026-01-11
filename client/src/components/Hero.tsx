@@ -26,15 +26,15 @@ export function Hero() {
           >
             <div className="inline-flex items-center px-3 py-1 rounded-full border border-primary/20 bg-primary/5 text-primary text-sm font-medium mb-6">
               <span className="flex h-2 w-2 rounded-full bg-primary mr-2"></span>
-              Fresh Graduate | Aspiring Developer
+              Aspiring Java Backend Developer
             </div>
             
             <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6 text-foreground font-display">
-              Passionate about building <span className="text-gradient">innovative</span> digital solutions.
+              Building robust <span className="text-gradient">backend</span> systems with Java.
             </h1>
             
             <p className="text-xl text-muted-foreground mb-8 max-w-lg leading-relaxed">
-              I'm a recent Computer Science graduate and Full Stack Developer focused on creating clean, efficient, and user-friendly web applications.
+              I'm a recent graduate and Java Backend Developer focused on building scalable, efficient, and secure server-side applications using Spring Boot and microservices.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 mb-12">

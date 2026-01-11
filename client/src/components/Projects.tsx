@@ -5,23 +5,23 @@ import { motion } from "framer-motion";
 
 const projects = [
   {
-    title: "Personal Portfolio Website",
-    description: "Built this modern, responsive portfolio using React, Tailwind CSS, and Framer Motion to showcase my projects and skills.",
-    tags: ["React", "Tailwind CSS", "Framer Motion", "Vite"],
-    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
-    links: { demo: "#", code: "#" }
-  },
-  {
-    title: "University Management System",
-    description: "A final year project focusing on student registration, course management, and grade tracking using the MERN stack.",
-    tags: ["MongoDB", "Express", "React", "Node.js"],
+    title: "Library Management System",
+    description: "A robust backend system built with Java and Spring Boot for managing book inventory, user memberships, and loan tracking.",
+    tags: ["Java", "Spring Boot", "PostgreSQL", "Maven"],
     image: "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=800&q=80",
     links: { demo: "#", code: "#" }
   },
   {
-    title: "Weather Forecast Application",
-    description: "A real-time weather app that uses a third-party API to provide current weather conditions and a 5-day forecast.",
-    tags: ["JavaScript", "Fetch API", "CSS3", "OpenWeatherMap"],
+    title: "E-Wallet Microservice",
+    description: "A secure transaction processing microservice featuring JWT authentication, transaction history, and wallet balance management.",
+    tags: ["Java", "Spring Boot", "Spring Security", "MySQL"],
+    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
+    links: { demo: "#", code: "#" }
+  },
+  {
+    title: "Student Grade API",
+    description: "A RESTful API designed to manage student academic records, featuring comprehensive CRUD operations and automated testing.",
+    tags: ["Java", "Hibernate", "JPA", "JUnit"],
     image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80",
     links: { demo: "#", code: "#" }
   }

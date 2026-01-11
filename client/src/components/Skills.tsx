@@ -3,16 +3,16 @@ import { motion } from "framer-motion";
 
 const skills = [
   {
-    category: "Languages & Core",
-    items: ["JavaScript", "C++", "Java", "Python", "HTML5/CSS3", "SQL", "Data Structures"]
+    category: "Backend Core",
+    items: ["Java (J2SE/J2EE)", "Spring Boot", "Hibernate/JPA", "Spring Security", "RESTful APIs", "Microservices"]
   },
   {
-    category: "Frameworks & Libraries",
-    items: ["React", "Node.js", "Express", "Tailwind CSS", "Bootstrap", "Redux"]
+    category: "Databases & Tools",
+    items: ["PostgreSQL", "MySQL", "MongoDB", "Maven", "Gradle", "JUnit", "Log4j"]
   },
   {
-    category: "Tools",
-    items: ["Git", "GitHub", "VS Code", "Postman", "Figma"]
+    category: "DevOps & Cloud",
+    items: ["Git", "GitHub", "Docker", "Postman", "AWS (Basics)", "Swagger/OpenAPI"]
   }
 ];
 
