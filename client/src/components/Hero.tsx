@@ -26,15 +26,15 @@ export function Hero() {
           >
             <div className="inline-flex items-center px-3 py-1 rounded-full border border-primary/20 bg-primary/5 text-primary text-sm font-medium mb-6">
               <span className="flex h-2 w-2 rounded-full bg-primary mr-2"></span>
-              Available for new projects
+              Fresh Graduate | Aspiring Developer
             </div>
             
             <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6 text-foreground font-display">
-              Building digital experiences with <span className="text-gradient">passion</span> & precision.
+              Passionate about building <span className="text-gradient">innovative</span> digital solutions.
             </h1>
             
             <p className="text-xl text-muted-foreground mb-8 max-w-lg leading-relaxed">
-              I'm a Full Stack Developer specializing in building exceptional digital experiences that are fast, accessible, and visually stunning.
+              I'm a recent Computer Science graduate and Full Stack Developer focused on creating clean, efficient, and user-friendly web applications.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 mb-12">
@@ -99,8 +99,8 @@ export function Hero() {
                   transition={{ delay: 1 }}
                   className="absolute top-12 right-[-20px] bg-background/90 backdrop-blur-md p-4 rounded-xl shadow-lg border border-border/50"
                 >
-                  <div className="text-2xl font-bold text-primary font-display">5+</div>
-                  <div className="text-xs text-muted-foreground font-medium">Years Exp.</div>
+                  <div className="text-2xl font-bold text-primary font-display">2025</div>
+                  <div className="text-xs text-muted-foreground font-medium">Graduate</div>
                 </motion.div>
               </div>
             </div>

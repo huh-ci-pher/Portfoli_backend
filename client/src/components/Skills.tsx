@@ -3,16 +3,16 @@ import { motion } from "framer-motion";
 
 const skills = [
   {
-    category: "Frontend",
-    items: ["React", "TypeScript", "Tailwind CSS", "Next.js", "Framer Motion", "Redux", "HTML5/CSS3"]
+    category: "Languages & Core",
+    items: ["JavaScript", "C++", "Java", "Python", "HTML5/CSS3", "SQL", "Data Structures"]
   },
   {
-    category: "Backend",
-    items: ["Node.js", "Express", "PostgreSQL", "GraphQL", "Python", "Redis", "Drizzle ORM"]
+    category: "Frameworks & Libraries",
+    items: ["React", "Node.js", "Express", "Tailwind CSS", "Bootstrap", "Redux"]
   },
   {
-    category: "Tools & DevOps",
-    items: ["Git", "Docker", "AWS", "CI/CD", "Jest", "Figma", "Vercel"]
+    category: "Tools",
+    items: ["Git", "GitHub", "VS Code", "Postman", "Figma"]
   }
 ];
 

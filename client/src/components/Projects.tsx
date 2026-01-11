@@ -5,23 +5,23 @@ import { motion } from "framer-motion";
 
 const projects = [
   {
-    title: "E-Commerce Dashboard",
-    description: "A comprehensive analytics dashboard for online retailers featuring real-time data visualization and inventory management.",
-    tags: ["React", "TypeScript", "Recharts", "Tailwind"],
+    title: "Personal Portfolio Website",
+    description: "Built this modern, responsive portfolio using React, Tailwind CSS, and Framer Motion to showcase my projects and skills.",
+    tags: ["React", "Tailwind CSS", "Framer Motion", "Vite"],
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
     links: { demo: "#", code: "#" }
   },
   {
-    title: "Task Management App",
-    description: "Collaborative project management tool with drag-and-drop interfaces, team chat, and file sharing capabilities.",
-    tags: ["Next.js", "PostgreSQL", "Socket.io", "Prisma"],
+    title: "University Management System",
+    description: "A final year project focusing on student registration, course management, and grade tracking using the MERN stack.",
+    tags: ["MongoDB", "Express", "React", "Node.js"],
     image: "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=800&q=80",
     links: { demo: "#", code: "#" }
   },
   {
-    title: "AI Content Generator",
-    description: "SaaS platform leveraging OpenAI to help marketers generate blog posts and social media content in seconds.",
-    tags: ["React", "OpenAI API", "Stripe", "Node.js"],
+    title: "Weather Forecast Application",
+    description: "A real-time weather app that uses a third-party API to provide current weather conditions and a 5-day forecast.",
+    tags: ["JavaScript", "Fetch API", "CSS3", "OpenWeatherMap"],
     image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80",
     links: { demo: "#", code: "#" }
   }
