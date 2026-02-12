@@ -1,44 +1,61 @@
 # Java Backend Developer Portfolio
 
-A professional portfolio website tailored for a Java Backend Developer, showcasing skills in Spring Boot, REST APIs, and robust server-side systems.
+A professional, full-stack portfolio website tailored for a Java Backend Developer. This project showcases skills in Spring Boot, REST APIs, and modern frontend development with React and Vite.
 
-## Features
+## 🚀 Tech Stack
 
-- **Hero Section**: Highlights specialization in Java Backend development.
-- **About Me**: Detailing core competencies and academic background.
-- **Technical Skills**: Categorized display of Java ecosystem, databases, and DevOps tools.
-- **Projects Showcase**: Academic and personal projects emphasizing backend logic.
-- **Contact Form**: Functional contact form for professional inquiries.
-- **Responsive Design**: Optimized for desktop and mobile viewing.
+### Backend
+- **Core**: Java 21, Spring Boot 3.4.2
+- **Data**: Spring Data JPA, H2 (Development) / PostgreSQL (Production)
+- **Build**: Maven
+- **Validation**: Lombok
 
-## Tech Stack
+### Frontend
+- **Framework**: React 18, Vite
+- **Styling**: Tailwind CSS, Framer Motion (Animations)
+- **Icons**: Lucide React
+- **Icons**: TanStack React Query (State Management)
 
-- **Frontend**: React, Tailwind CSS, Framer Motion, Lucide Icons.
-- **Backend**: Node.js, Express (for form submission handling).
-- **Database**: PostgreSQL with Drizzle ORM.
-- **Build Tool**: Vite.
+## ✨ Key Features
+- **Modern UI**: Clean, responsive design with glassmorphism and smooth animations.
+- **Contact Persistence**: Functional contact form that persists messages to a Java backend.
+- **Real-time Dev**: Vite development server with proxying to the Spring Boot API.
+- **Robust Architecture**: Separation of concerns with a dedicated Spring Boot service layer.
 
-## Getting Started
+## 🛠️ Getting Started
 
-1. **Install Dependencies**:
+### Prerequisites
+- **Java 21** or higher
+- **Node.js 18** or higher
+- **Maven** (system-wide or use provided wrapper in `java_backend`)
+
+### Running the Backend
+1. Navigate to the backend directory:
+   ```bash
+   cd java_backend
+   ```
+2. Run the application:
+   ```bash
+   mvn spring-boot:run
+   ```
+   The backend will start on [http://localhost:8080](http://localhost:8080).
+
+### Running the Frontend
+1. Install dependencies (from the root directory):
    ```bash
    npm install
    ```
-
-2. **Database Setup**:
-   Ensure you have a PostgreSQL database available and set the `DATABASE_URL` environment variable.
-   ```bash
-   npm run db:push
-   ```
-
-3. **Run Development Server**:
+2. Start the development server:
    ```bash
    npm run dev
    ```
+   The frontend will start on [http://localhost:5000](http://localhost:5000) and automatically proxy API calls to the backend.
 
-## Project Structure
-
-- `client/`: React frontend code.
-- `server/`: Express backend and database logic.
-- `shared/`: Shared schemas and route definitions.
+## 📁 Project Structure
+- `java_backend/`: Spring Boot source code and Maven configuration.
+- `client/`: React frontend source code.
+- `shared/`: (Legacy) Shared TypeScript schemas.
 - `attached_assets/`: Static image assets.
+
+## 📝 License
+MIT
