@@ -1,49 +1,39 @@
-# Java Backend Developer Portfolio
+# Java Backend Developer# Portfolio: Java Backend & Premium UI
 
-A professional, full-stack portfolio website tailored for a Java Backend Developer. This project showcases skills in Spring Boot, REST APIs, and modern frontend development with React and Vite.
+A high-performance personal portfolio built with a **Java Spring Boot** backend and a **React (Vite)** frontend, featuring premium animations and glassmorphism.
 
-## 🚀 Tech Stack
+## 🚀 Features
 
-### Backend
-- **Core**: Java 21, Spring Boot 3.4.2
-- **Data**: Spring Data JPA, H2 (Development) / PostgreSQL (Production)
-- **Build**: Maven
-- **Validation**: Lombok
+### Backend (Java Spring Boot)
+- **RESTful API**: Clean, transactional endpoints for contact form submissions.
+- **Spring Data JPA**: Robust data persistence layer.
+- **Maven**: Standardized dependency management and build automation.
+- **H2/PostgreSQL**: Support for multiple database environments.
 
-### Frontend
-- **Framework**: React 18, Vite
-- **Styling**: Tailwind CSS, Framer Motion (Animations)
-- **Icons**: Lucide React
-- **Icons**: TanStack React Query (State Management)
+### Frontend (React + Vite)
+- **Advanced Framer Motion**: Staggered entrance animations and floating tech icons.
+- **Intersection Observer**: Dynamic Navbar that tracks active sections.
+- **Custom Scrollbar**: Seamless, sleek UI design.
+- **Glassmorphism**: High-blur, translucent components for a modern look.
 
-## ✨ Key Features
-- **Modern UI**: Clean, responsive design with glassmorphism and smooth animations.
-- **Contact Persistence**: Functional contact form that persists messages to a Java backend.
-- **Real-time Dev**: Vite development server with proxying to the Spring Boot API.
-- **Robust Architecture**: Separation of concerns with a dedicated Spring Boot service layer.
+## 🛠️ Tech Stack
 
-## 🛠️ Getting Started
+- **Frontend**: React, TypeScript, Tailwind CSS, Framer Motion, Lucide Icons.
+- **Backend**: Java 17+, Spring Boot 3.4.x, Maven, H2.
 
-### Prerequisites
-- **Java 21** or higher
-- **Node.js 18** or higher
-- **Maven** (system-wide or use provided wrapper in `java_backend`)
+## 💻 Running Locally
 
-### Running the Backend
-1. Navigate to the backend directory:
+### 1. Prerequisites
+- JDK 17 or higher
+- Node.js & npm
+- Maven
+
+### 2. Startup
+1. **Start the Backend**:
    ```bash
    cd java_backend
-   ```
-2. Run the application:
-   ```bash
    mvn spring-boot:run
    ```
-   The backend will start on [http://localhost:8080](http://localhost:8080).
-
-### Running the Frontend
-1. Install dependencies (from the root directory):
-   ```bash
-   npm install
    ```
 2. Start the development server:
    ```bash

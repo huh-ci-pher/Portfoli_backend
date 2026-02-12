@@ -1,0 +1,10 @@
+
+> rest-express@1.0.0 dev
+> vite --port 6060 --host 0.0.0.0 --port 6060 --host 0.0.0.0
+
+
+  VITE v6.4.1  ready in 2012 ms
+
+  ➜  Local:   http://localhost:6060/
+  ➜  Network: http://10.255.255.254:6060/
+  ➜  Network: http://172.22.33.227:6060/

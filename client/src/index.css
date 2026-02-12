@@ -8,20 +8,20 @@
   --font-sans: 'Inter', sans-serif;
   --font-display: 'Montserrat', sans-serif;
 
-  /* Clean, Professional Blue-Slate Palette */
-  --background: 210 40% 98%;      /* Slate 50 */
-  --foreground: 222 47% 11%;      /* Slate 900 */
+  /* Premium Slate & Ocean Blue Palette */
+  --background: 220 33% 98%;      /* Very light blue-slate */
+  --foreground: 224 71% 4%;       /* Deep dark blue */
   
-  --primary: 221 83% 53%;         /* Blue 600 */
+  --primary: 221 83% 53%;         /* Royal Blue 600 */
   --primary-foreground: 210 40% 98%;
   
-  --secondary: 215 16% 47%;       /* Slate 500 */
+  --secondary: 222 47% 11%;       /* Navy Blue */
   --secondary-foreground: 210 40% 98%;
   
-  --muted: 214 32% 91%;           /* Slate 200 */
+  --muted: 214 32% 91%;
   --muted-foreground: 215 16% 47%;
   
-  --accent: 210 40% 96.1%;        /* Slate 100 */
+  --accent: 217 91% 60%;          /* Vibrant Blue */
   --accent-foreground: 222 47% 11.2%;
   
   --destructive: 0 84.2% 60.2%;
@@ -35,7 +35,7 @@
 }
 
 .dark {
-  --background: 222 47% 11%;
+  --background: 224 71% 4%;
   --foreground: 210 40% 98%;
   
   --primary: 217 91% 60%;
@@ -47,15 +47,10 @@
   --muted: 217 19% 27%;
   --muted-foreground: 215 20% 65%;
   
-  --accent: 217 19% 27%;
+  --accent: 217 91% 60%;
   --accent-foreground: 210 40% 98%;
   
-  --destructive: 0 62.8% 30.6%;
-  --destructive-foreground: 210 40% 98%;
-  
   --border: 217 19% 27%;
-  --input: 217 19% 27%;
-  --ring: 217 91% 60%;
 }
 
 @layer base {
@@ -74,18 +69,38 @@
   h1, h2, h3, h4, h5, h6 {
     @apply font-display tracking-tight;
   }
+
+  /* Custom Sleek Scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-background;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-muted-foreground/20 rounded-full border-2 border-solid border-background hover:bg-muted-foreground/40 transition-colors;
+  }
 }
 
 @layer utilities {
   .text-gradient {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-blue-400;
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary via-blue-500 to-accent;
   }
   
   .glass-nav {
-    @apply bg-background/80 backdrop-blur-md border-b border-border/50 sticky top-0 z-50 transition-all duration-300;
+    @apply bg-background/70 backdrop-blur-xl border-b border-white/10 sticky top-0 z-50 transition-all duration-300;
   }
 
-  .card-hover {
-    @apply transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-primary/20;
+  .glow-sm {
+    box-shadow: 0 0 20px -5px hsl(var(--primary) / 0.3);
+  }
+
+  .glow-primary {
+    box-shadow: 0 0 40px -10px hsl(var(--primary) / 0.4);
+  }
+
+  .bg-vibrant {
+    background: radial-gradient(circle at top right, hsl(var(--primary) / 0.1), transparent 40%),
+                radial-gradient(circle at bottom left, hsl(var(--accent) / 0.05), transparent 40%);
   }
 }

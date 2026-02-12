@@ -1,6 +1,6 @@
 import { Section } from "./Section";
 import { Badge } from "@/components/ui/badge";
-import { ExternalLink, Github } from "lucide-react";
+import { ExternalLink, Github, Folder } from "lucide-react";
 import { motion } from "framer-motion";
 
 const projects = [
@@ -28,54 +28,78 @@ const projects = [
 ];
 
 export function Projects() {
+  const containerVariants = {
+    hidden: { opacity: 0 },
+    visible: {
+      opacity: 1,
+      transition: {
+        staggerChildren: 0.15
+      }
+    }
+  };
+
+  const itemVariants = {
+    hidden: { opacity: 0, y: 30 },
+    visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } }
+  };
+
   return (
-    <Section 
-      id="projects" 
-      title="Featured Projects" 
-      subtitle="A selection of recent work demonstrating my technical capabilities."
+    <Section
+      id="projects"
+      title="Featured Projects"
+      subtitle="A selection of recent work demonstrating my technical capabilities in backend development."
     >
-      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <motion.div
+        variants={containerVariants}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true }}
+        className="grid md:grid-cols-2 lg:grid-cols-3 gap-10"
+      >
         {projects.map((project, index) => (
           <motion.div
             key={index}
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: index * 0.1 }}
-            className="group bg-card rounded-2xl overflow-hidden border border-border/50 shadow-sm hover:shadow-xl hover:shadow-primary/5 transition-all duration-300 hover:-translate-y-1"
+            variants={itemVariants}
+            className="group bg-background rounded-[2rem] overflow-hidden border border-border/50 shadow-xl shadow-black/5 hover:shadow-primary/10 transition-all duration-500 hover:-translate-y-2 hover:glow-sm"
           >
             <div className="relative overflow-hidden aspect-video">
-              <img 
-                src={project.image} 
-                alt={project.title} 
-                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              <img
+                src={project.image}
+                alt={project.title}
+                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
               />
-              <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-4">
-                <a 
+              <div className="absolute inset-0 bg-primary/60 backdrop-blur-[2px] opacity-0 group-hover:opacity-100 transition-all duration-500 flex items-center justify-center gap-6">
+                <motion.a
+                  whileHover={{ scale: 1.1, y: -2 }}
                   href={project.links.demo}
-                  className="p-3 bg-white text-black rounded-full hover:scale-110 transition-transform"
+                  className="w-12 h-12 bg-white text-primary rounded-2xl flex items-center justify-center shadow-xl transition-transform"
                   title="View Demo"
                 >
-                  <ExternalLink size={20} />
-                </a>
-                <a 
+                  <ExternalLink size={24} />
+                </motion.a>
+                <motion.a
+                  whileHover={{ scale: 1.1, y: -2 }}
                   href={project.links.code}
-                  className="p-3 bg-white text-black rounded-full hover:scale-110 transition-transform"
+                  className="w-12 h-12 bg-white text-primary rounded-2xl flex items-center justify-center shadow-xl transition-transform"
                   title="View Code"
                 >
-                  <Github size={20} />
-                </a>
+                  <Github size={24} />
+                </motion.a>
               </div>
             </div>
-            
-            <div className="p-6">
-              <h3 className="text-xl font-bold mb-2 group-hover:text-primary transition-colors">{project.title}</h3>
-              <p className="text-muted-foreground mb-4 line-clamp-2 text-sm">
+
+            <div className="p-8">
+              <div className="flex items-center gap-2 mb-4">
+                <Folder size={16} className="text-primary" />
+                <span className="text-[10px] font-black uppercase tracking-[0.2em] text-muted-foreground">Project Case Study</span>
+              </div>
+              <h3 className="text-2xl font-black mb-3 group-hover:text-primary transition-colors duration-300">{project.title}</h3>
+              <p className="text-muted-foreground mb-6 line-clamp-2 text-sm font-medium leading-relaxed">
                 {project.description}
               </p>
               <div className="flex flex-wrap gap-2">
                 {project.tags.map((tag) => (
-                  <Badge key={tag} variant="secondary" className="bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">
+                  <Badge key={tag} variant="secondary" className="bg-primary/5 hover:bg-primary/10 text-primary border-primary/10 font-bold px-3 py-1 rounded-lg">
                     {tag}
                   </Badge>
                 ))}
@@ -83,7 +107,7 @@ export function Projects() {
             </div>
           </motion.div>
         ))}
-      </div>
+      </motion.div>
     </Section>
   );
 }
