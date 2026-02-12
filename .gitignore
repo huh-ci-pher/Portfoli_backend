@@ -4,3 +4,18 @@ dist
 server/public
 vite.config.ts.*
 *.tar.gz
+
+# Logs and PIDs
+*.log
+*.pid
+spring_9090.log
+vite_6060.log
+spring_native.log
+spring_native_error.log
+vite_native.log
+vite_native_error.log
+
+# IDEs
+.idea
+.vscode
+*.iml
